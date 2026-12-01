@@ -429,10 +429,10 @@ export const ShopPage: React.FC<ShopPageProps> = ({
             return (
               <div
                 key={item.id}
-                className="group flex flex-col justify-between relative bg-white rounded-none p-0"
+                className="group flex flex-col justify-between relative bg-[#f5f5f5] rounded-none p-0"
               >
-                {/* Image Frame (Nike product-card-image: #f5f5f5 square, rounded 0px, zero shadow) */}
-                <div className="relative w-full aspect-square bg-[#f5f5f5] rounded-none overflow-hidden mb-3">
+                {/* Image Frame (Nike product-card-image: #ebebeb square, rounded 0px, zero shadow) */}
+                <div className="relative w-full aspect-square bg-[#ebebeb] rounded-none overflow-hidden mb-3">
                   <img
                     src={item.img1}
                     alt={item.name}
@@ -562,9 +562,6 @@ export const ShopPage: React.FC<ShopPageProps> = ({
                           {formattedPrice}원
                         </span>
                       )}
-                    </div>
-                    <div className="text-[10px] text-[#9e9ea0] font-normal mt-0.5">
-                      즉시 구매가
                     </div>
                   </div>
                 </div>

@@ -454,7 +454,7 @@ function AppContent() {
   const highlightProduct = productsData.find((p) => p.id === 'bag-1') || productsData[0] || PRODUCTS[0];
 
   return (
-    <div className="min-h-screen bg-white text-[#111111] font-sans antialiased selection:bg-black selection:text-white flex flex-col">
+    <div className="min-h-screen bg-[#f5f5f5] text-[#111111] font-sans antialiased selection:bg-black selection:text-white flex flex-col">
       {/* 1. Header with announcement, nav links, and Admin Authentication */}
       <Header
         activeNavTab={activeNavTab}
@@ -490,17 +490,22 @@ function AppContent() {
         {/* VIEW 1: HOME PAGE */}
         {activeNavTab === 'home' && (
           <HomePage
+            products={productsData}
             onNavigateTab={handleSelectNavTab}
             onOpenPTModal={() => setIsPTOpen(true)}
             onSelectBrand={(brand) => {
+              setCurrentGender('all');
+              setCurrentCategory('all');
               setSelectedBrand(brand);
               handleSelectNavTab('shop');
             }}
             onSelectCategory={(gender, category) => {
+              setSelectedBrand(null);
               setCurrentGender(gender);
               setCurrentCategory(category);
               handleSelectNavTab('shop');
             }}
+            onSelectProduct={setSelectedProductDetail}
             onQuickAddToCart={(prod) => handleAddToCart(prod)}
             onToggleWishlist={handleToggleWishlist}
             isWishlisted={isWishlisted}

@@ -71,12 +71,12 @@ export const Header: React.FC<HeaderProps> = ({
               )}
               <span>
                 {seasonGiftStatus === 'applied'
-                  ? '기프트 적용됨'
+                  ? '쿠폰 적용됨'
                   : seasonGiftStatus === 'available'
-                  ? '기프트 쿠폰 적용'
+                  ? '쿠폰 적용'
                   : seasonGiftStatus === 'used'
-                  ? '기프트 사용완료'
-                  : '기프트 쿠폰 받기'}
+                  ? '쿠폰 사용완료'
+                  : '쿠폰 받기'}
               </span>
             </button>
           </div>
@@ -91,7 +91,7 @@ export const Header: React.FC<HeaderProps> = ({
       )}
 
       {/* PRIMARY NAV (Nike primary-nav: bg #ffffff, text #111111, height 60px, 2px active underline) */}
-      <header className="sticky top-0 z-40 bg-white border-b border-[#e5e5e5] transition-all">
+      <header className="sticky top-0 z-40 bg-[#f5f5f5] border-b border-[#e5e5e5] transition-all">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4 sm:gap-8">
           
           {/* Zone 1: Logo & Nav Links */}
@@ -176,7 +176,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Search Pill (Nike search-pill: bg #f5f5f5, rounded-full, h-10, px-4) */}
             <button
               onClick={onOpenSearch}
-              className="hidden lg:flex items-center space-x-2.5 bg-[#f5f5f5] hover:bg-[#e5e5e5] text-[#707072] hover:text-[#111111] px-4 py-2 rounded-full h-10 w-44 xl:w-56 text-sm transition-colors cursor-pointer"
+              className="hidden lg:flex items-center space-x-2.5 bg-white hover:bg-[#e5e5e5] border border-[#e5e5e5] text-[#707072] hover:text-[#111111] px-4 py-2 rounded-full h-10 w-44 xl:w-56 text-sm transition-colors cursor-pointer"
               title="검색창 열기"
             >
               <Search className="w-4 h-4 text-[#707072]" />
@@ -186,7 +186,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Mobile / Compact Search Icon Button */}
             <button
               onClick={onOpenSearch}
-              className="lg:hidden w-10 h-10 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
+              className="lg:hidden w-10 h-10 rounded-full bg-white hover:bg-[#e5e5e5] border border-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
               aria-label="Search"
               title="검색"
             >
@@ -199,7 +199,7 @@ export const Header: React.FC<HeaderProps> = ({
               className={`h-10 px-3 sm:px-3.5 rounded-full flex items-center space-x-1.5 text-xs font-medium transition-colors cursor-pointer relative ${
                 activeNavTab === 'mypage'
                   ? 'bg-[#111111] text-white'
-                  : 'bg-[#f5f5f5] hover:bg-[#e5e5e5] text-[#111111]'
+                  : 'bg-white hover:bg-[#e5e5e5] border border-[#e5e5e5] text-[#111111]'
               }`}
               aria-label="My Page"
               title="마이페이지 (로그인/주문/쿠폰/후기/고객센터)"
@@ -218,7 +218,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Wishlist Trigger (Nike button-icon-circular: 40px rounded-full bg #f5f5f5) */}
             <button
               onClick={onOpenWishlist}
-              className="w-10 h-10 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] relative transition-colors cursor-pointer"
+              className="w-10 h-10 rounded-full bg-white hover:bg-[#e5e5e5] border border-[#e5e5e5] flex items-center justify-center text-[#111111] relative transition-colors cursor-pointer"
               aria-label="Wishlist"
               title="위시리스트"
             >
@@ -230,10 +230,10 @@ export const Header: React.FC<HeaderProps> = ({
               )}
             </button>
 
-            {/* Cart Trigger (Nike button-icon-circular: 40px rounded-full bg #f5f5f5) */}
+            {/* Cart Trigger (Nike button-icon-circular: 40px rounded-full) */}
             <button
               onClick={onOpenCart}
-              className="w-10 h-10 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] relative transition-colors cursor-pointer"
+              className="w-10 h-10 rounded-full bg-white hover:bg-[#e5e5e5] border border-[#e5e5e5] flex items-center justify-center text-[#111111] relative transition-colors cursor-pointer"
               aria-label="Cart"
               title="장바구니"
             >
@@ -249,7 +249,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Mobile Navigation Strip */}
-        <div className="md:hidden flex items-center justify-around border-t border-[#e5e5e5] py-2 px-2 bg-white text-xs font-medium tracking-wider overflow-x-auto">
+        <div className="md:hidden flex items-center justify-around border-t border-[#e5e5e5] py-2 px-2 bg-[#f5f5f5] text-xs font-medium tracking-wider overflow-x-auto">
           <button
             onClick={() => onSelectNavTab('home')}
             className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'home' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}

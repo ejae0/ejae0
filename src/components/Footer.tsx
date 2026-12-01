@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({
 
   return (
     <>
-      <footer className="bg-white text-[#707072] border-t border-[#cacacb] pt-14 pb-12 mt-16 select-none">
+      <footer className="bg-[#f5f5f5] text-[#707072] border-t border-[#cacacb] pt-14 pb-12 mt-16 select-none">
         <div className="max-w-[1440px] mx-auto px-6 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pb-12 border-b border-[#e5e5e5]">
             {/* Brand Info */}

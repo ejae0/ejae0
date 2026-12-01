@@ -313,10 +313,10 @@ export const SalePage: React.FC<SalePageProps> = ({
           return (
             <div
               key={item.id}
-              className="group flex flex-col justify-between bg-white rounded-none p-0"
+              className="group flex flex-col justify-between bg-[#f5f5f5] rounded-none p-0"
             >
               {/* Image Frame */}
-              <div className="relative w-full aspect-square bg-[#f5f5f5] rounded-none overflow-hidden mb-3">
+              <div className="relative w-full aspect-square bg-[#ebebeb] rounded-none overflow-hidden mb-3">
                 <img
                   src={item.img1}
                   alt={item.name}
