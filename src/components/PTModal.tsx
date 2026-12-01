@@ -49,7 +49,7 @@ export const PTModal: React.FC<PTModalProps> = ({
         <div className="p-6 md:p-8 overflow-y-auto space-y-6">
           <div className="relative aspect-video w-full overflow-hidden bg-black border border-[#39393b] group rounded-none">
             <img
-              src="/src/assets/images/pt_matin_kim_campaign_1793684668781.jpg"
+              src={`${import.meta.env.BASE_URL}src/assets/images/pt_matin_kim_campaign_1793684668781.jpg`}
               alt="Matin Kim Film Player"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover opacity-80"

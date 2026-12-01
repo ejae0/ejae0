@@ -19,7 +19,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onExploreShop, onViewPT 
       subtitle: '감각적인 브랜드 큐레이션. 단순한 옷이 아닌 당신의 일상을 채우는 서사적 스타일 제안.',
       btnText: 'EXPLORE SHOP',
       action: onExploreShop,
-      image: '/src/assets/images/hero_quiet_luxury_1793684667332.jpg',
+      image: `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
       alt: 'Quiet luxury fashion editorial camel coat'
     },
     {
@@ -30,7 +30,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onExploreShop, onViewPT 
       subtitle: 'MONO:DAY 단독 혜택으로 만나는 이번 시즌 프리미엄 아카이브 라인업.',
       btnText: 'VIEW PT ISSUE',
       action: onViewPT,
-      image: '/src/assets/images/hero_spring_collection_1793684668384.jpg',
+      image: `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
       alt: 'Dunst and Mardi 26FW exclusive presentation'
     }
   ];

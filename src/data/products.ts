@@ -1900,7 +1900,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX CLASSIC DOUBLE BREASTED TRENCH COAT",
     "price": 310000,
     "discount": 20,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "DUNST의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2012,7 +2012,7 @@ export const PRODUCTS: Product[] = [
     "name": "Minimal Wool Crop Blazer [Black]",
     "price": 368000,
     "discount": 15,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "POLYTERU의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2048,7 +2048,7 @@ export const PRODUCTS: Product[] = [
     "name": "Over-size Wool Double Trench Coat",
     "price": 373000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "INSILENCE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2085,7 +2085,7 @@ export const PRODUCTS: Product[] = [
     "name": "Balmacaan Short Wool Jacket",
     "price": 294000,
     "discount": 10,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "BELIER의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2193,7 +2193,7 @@ export const PRODUCTS: Product[] = [
     "name": "Structured Trench Parka [Sand]",
     "price": 312000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "COOR의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2228,7 +2228,7 @@ export const PRODUCTS: Product[] = [
     "name": "Vintage Leather Biker Jacket",
     "price": 357000,
     "discount": 20,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "DOFF JASON의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2265,7 +2265,7 @@ export const PRODUCTS: Product[] = [
     "name": "Semi-Over Wool Single Blazer",
     "price": 239000,
     "discount": 15,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "LAFUDGESTORE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2374,7 +2374,7 @@ export const PRODUCTS: Product[] = [
     "name": "Handmade Cashmere Blend Robe Coat",
     "price": 428000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "THE NORTH FACE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2411,7 +2411,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX CLASSIC DOUBLE BREASTED TRENCH COAT [Ver.2]",
     "price": 310000,
     "discount": 5,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "thisisneverthat의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2448,7 +2448,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX BALMACAAN COAT [KHAKI] [Ver.2]",
     "price": 342000,
     "discount": 15,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "DUNST의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2558,7 +2558,7 @@ export const PRODUCTS: Product[] = [
     "name": "Over-size Wool Double Trench Coat [Ver.2]",
     "price": 373000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "POLYTERU의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2594,7 +2594,7 @@ export const PRODUCTS: Product[] = [
     "name": "Balmacaan Short Wool Jacket [Ver.2]",
     "price": 294000,
     "discount": 15,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "INSILENCE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2631,7 +2631,7 @@ export const PRODUCTS: Product[] = [
     "name": "Minimalist Suede Trucker Jacket [Ver.2]",
     "price": 328000,
     "discount": 10,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "BELIER의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2739,7 +2739,7 @@ export const PRODUCTS: Product[] = [
     "name": "Vintage Leather Biker Jacket [Ver.2]",
     "price": 357000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "COOR의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2775,7 +2775,7 @@ export const PRODUCTS: Product[] = [
     "name": "Semi-Over Wool Single Blazer [Ver.2]",
     "price": 239000,
     "discount": 15,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "DOFF JASON의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2811,7 +2811,7 @@ export const PRODUCTS: Product[] = [
     "name": "Cropped Tweed Collarless Jacket [Ver.2]",
     "price": 272000,
     "discount": 10,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "LAFUDGESTORE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2920,7 +2920,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX CLASSIC DOUBLE BREASTED TRENCH COAT [Ver.3]",
     "price": 310000,
     "discount": 20,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "THE NORTH FACE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2959,7 +2959,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX BALMACAAN COAT [KHAKI] [Ver.3]",
     "price": 342000,
     "discount": 5,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "thisisneverthat의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -2995,7 +2995,7 @@ export const PRODUCTS: Product[] = [
     "name": "Utility Pocket Shell Jacket [Black] [Ver.3]",
     "price": 287000,
     "discount": 10,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "DUNST의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3104,7 +3104,7 @@ export const PRODUCTS: Product[] = [
     "name": "Balmacaan Short Wool Jacket [Ver.3]",
     "price": 294000,
     "discount": 15,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "POLYTERU의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3140,7 +3140,7 @@ export const PRODUCTS: Product[] = [
     "name": "Minimalist Suede Trucker Jacket [Ver.3]",
     "price": 328000,
     "discount": 20,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "INSILENCE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3177,7 +3177,7 @@ export const PRODUCTS: Product[] = [
     "name": "Grandad Collar Quilted Jacket [Ver.3]",
     "price": 380000,
     "discount": 10,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "BELIER의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3286,7 +3286,7 @@ export const PRODUCTS: Product[] = [
     "name": "Semi-Over Wool Single Blazer [Ver.3]",
     "price": 239000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "COOR의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3321,7 +3321,7 @@ export const PRODUCTS: Product[] = [
     "name": "Cropped Tweed Collarless Jacket [Ver.3]",
     "price": 272000,
     "discount": 10,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "DOFF JASON의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3357,7 +3357,7 @@ export const PRODUCTS: Product[] = [
     "name": "Reversible Windbreaker Blouson [Ver.3]",
     "price": 205000,
     "discount": 15,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "LAFUDGESTORE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3468,7 +3468,7 @@ export const PRODUCTS: Product[] = [
     "name": "UNISEX BALMACAAN COAT [KHAKI] [Ver.4]",
     "price": 342000,
     "discount": 15,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "THE NORTH FACE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3506,7 +3506,7 @@ export const PRODUCTS: Product[] = [
     "name": "Utility Pocket Shell Jacket [Black] [Ver.4]",
     "price": 287000,
     "discount": 5,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "thisisneverthat의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3542,7 +3542,7 @@ export const PRODUCTS: Product[] = [
     "name": "Minimal Wool Crop Blazer [Black] [Ver.4]",
     "price": 368000,
     "discount": 15,
-    "img1": "/src/assets/images/editorial_bento_dunst_1793684669027.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "DUNST의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3650,7 +3650,7 @@ export const PRODUCTS: Product[] = [
     "name": "Minimalist Suede Trucker Jacket [Ver.4]",
     "price": 328000,
     "discount": 20,
-    "img1": "/src/assets/images/hero_quiet_luxury_1793684667332.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_quiet_luxury_1793684667332.jpg`,
     "img2": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop",
     "description": "POLYTERU의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [
@@ -3686,7 +3686,7 @@ export const PRODUCTS: Product[] = [
     "name": "Grandad Collar Quilted Jacket [Ver.4]",
     "price": 380000,
     "discount": 25,
-    "img1": "/src/assets/images/hero_spring_collection_1793684668384.jpg",
+    "img1": `${import.meta.env.BASE_URL}src/assets/images/hero_spring_collection_1793684668384.jpg`,
     "img2": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=800&auto=format&fit=crop",
     "description": "INSILENCE의 시그니처 감성을 담은 26FW 아우터 컬렉션 상품입니다. 뛰어난 내구성과 완성도 높은 실루엣으로 일상 속 자연스러운 스타일링을 제안합니다.",
     "details": [

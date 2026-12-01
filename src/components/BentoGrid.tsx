@@ -48,7 +48,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
           className="group relative md:col-span-2 md:row-span-2 bg-[#111111] cursor-pointer overflow-hidden rounded-none"
         >
           <img
-            src="/src/assets/images/editorial_bento_dunst_1793684669027.jpg"
+            src={`${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`}
             alt="Dunst Editorial Focus"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
