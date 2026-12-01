@@ -321,7 +321,7 @@ export const CategoryShowcaseSections: React.FC<CategoryShowcaseSectionsProps> =
           <section
             key={sectionKey}
             id={sectionKey}
-            className="w-[90%] max-w-[1280px] mx-auto"
+            className="max-w-[1440px] mx-auto px-6 sm:px-8"
           >
             <div className="bg-white border border-[#e5e5e5] rounded-none p-6 sm:p-8 relative">
               {/* Section Header */}
