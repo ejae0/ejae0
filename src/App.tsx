@@ -37,20 +37,30 @@ function AppContent() {
 
   // 1. Dynamic Products Data with localStorage persistence (CRUD Support)
   const [productsData, setProductsData] = useState<Product[]>(() => {
+    const CATALOG_VERSION = '2026-fictional-brands-v1';
     try {
+      const savedVersion = localStorage.getItem('monoday_catalog_version');
       const saved = localStorage.getItem('monoday_products');
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          return parsed.map((item: Product) => ({
-            ...item,
-            description:
-              typeof item.description === 'string'
-                ? item.description.replace(/24SS/gi, '26FW')
-                : item.description
-          }));
+          if (savedVersion === CATALOG_VERSION) {
+            return parsed.map((item: Product) => ({
+              ...item,
+              description:
+                typeof item.description === 'string'
+                  ? item.description.replace(/24SS/gi, '26FW')
+                  : item.description
+            }));
+          }
+          // Refresh built-in catalog items when brand data is updated while preserving custom admin items
+          const baseIds = new Set(PRODUCTS.map((p) => p.id));
+          const customItems = parsed.filter((item: Product) => item && !baseIds.has(item.id));
+          localStorage.setItem('monoday_catalog_version', CATALOG_VERSION);
+          return [...customItems, ...PRODUCTS];
         }
       }
+      localStorage.setItem('monoday_catalog_version', CATALOG_VERSION);
     } catch (e) {
       console.error('Failed to parse localStorage products', e);
     }
@@ -511,7 +521,7 @@ function AppContent() {
             isWishlisted={isWishlisted}
             highlightProduct={highlightProduct}
             onClaimGiftCoupon={handleClaimGiftCoupon}
-            ptGiftStatus={getGiftStatus('MATINKIM15')}
+            ptGiftStatus={getGiftStatus('KOMA15')}
           />
         )}
 
@@ -721,11 +731,11 @@ function AppContent() {
         isOpen={isPTOpen}
         onClose={() => setIsPTOpen(false)}
         onExploreCollection={() => {
-          setSelectedBrand('Matin Kim');
+          setSelectedBrand('KOMA STUDIO');
           handleSelectNavTab('shop');
         }}
         onClaimGiftCoupon={handleClaimGiftCoupon}
-        giftStatus={getGiftStatus('MATINKIM15')}
+        giftStatus={getGiftStatus('KOMA15')}
       />
 
       {/* Admin Login Modal (Password: 1245 or admin123) */}

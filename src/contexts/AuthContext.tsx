@@ -112,7 +112,21 @@ function loadInstantData(): InstantStoreData {
     const raw = localStorage.getItem(INSTANT_DATA_KEY);
     if (raw) {
       const parsed = JSON.parse(raw) as InstantStoreData;
-      if (parsed && parsed.profile) return parsed;
+      if (parsed && parsed.profile) {
+        if (Array.isArray(parsed.coupons)) {
+          parsed.coupons = parsed.coupons.map((c) =>
+            (c.code as string) === 'MATINKIM15'
+              ? {
+                  ...c,
+                  code: 'KOMA15',
+                  title: PROMO_CATALOG.KOMA15.title,
+                  description: PROMO_CATALOG.KOMA15.description,
+                }
+              : c
+          );
+        }
+        return parsed;
+      }
     }
   } catch {}
   return createDefaultInstantData();

@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Flame, Heart, ShoppingBag, Crown, Trash2 } from 'lucide-react';
-import { Product, SUBCATEGORIES } from '../data/products';
+import { Product } from '../data/products';
 import { getProductWishCount, formatWishCount } from './ShopPage';
 
 interface BestPageProps {
@@ -22,22 +22,11 @@ export const BestPage: React.FC<BestPageProps> = ({
   isAdmin = false,
   onDeleteProduct
 }) => {
-  const [currentGender, setCurrentGender] = useState<'all' | 'women' | 'men'>('all');
-  const [currentCategory, setCurrentCategory] = useState<string>('all');
-
-  const subcategories = SUBCATEGORIES[currentGender] || SUBCATEGORIES.all;
-
-  const bestProducts = products
-    .filter((p) => {
-      const matchGender = currentGender === 'all' || p.gender === currentGender;
-      const matchCategory = currentCategory === 'all' || p.category === currentCategory;
-      return matchGender && matchCategory;
-    })
+  const bestProducts = [...products]
     .sort((a, b) => a.bestRank - b.bestRank)
     .slice(0, 50);
 
-  const top3 = [...products].sort((a, b) => a.bestRank - b.bestRank).slice(0, 3);
-  const activeCategoryObj = subcategories.find((s) => s.id === currentCategory);
+  const top3 = bestProducts.slice(0, 3);
 
   const getColorHex = (colorName: string) => {
     const lower = colorName.toLowerCase();
@@ -56,8 +45,7 @@ export const BestPage: React.FC<BestPageProps> = ({
   return (
     <div className="max-w-[1440px] mx-auto px-6 sm:px-8 pt-4 sm:pt-5 pb-10 sm:pb-12">
       {/* Top 3 Podium Showcase Card (Nike neutral dark container) */}
-      {currentGender === 'all' && currentCategory === 'all' && (
-        <div className="bg-[#111111] text-white p-5 sm:p-6 mb-10 border border-[#39393b] rounded-none">
+      <div className="bg-[#111111] text-white p-5 sm:p-6 mb-8 border border-[#39393b] rounded-none">
           <div className="flex items-center justify-between border-b border-[#39393b] pb-3 mb-5">
             <span className="text-xs tracking-widest text-[#cacacb] font-medium uppercase flex items-center space-x-2">
               <Crown className="w-4 h-4 text-white" />
@@ -119,74 +107,6 @@ export const BestPage: React.FC<BestPageProps> = ({
               </div>
             ))}
           </div>
-        </div>
-      )}
-
-      {/* Filter Module (clean borderless strip) */}
-      <div className="pt-4 pb-0 mb-6 space-y-3">
-        {/* Gender Toggle */}
-        <div className="flex flex-col sm:flex-row sm:items-center space-y-2 sm:space-y-0 border-b border-[#e5e5e5] pb-3">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#707072] w-24 shrink-0">
-            GENDER
-          </span>
-          <div className="flex space-x-2 sm:space-x-3">
-            <button
-              onClick={() => setCurrentGender('all')}
-              className={`px-4 py-1.5 rounded-full text-xs font-medium tracking-normal transition-all cursor-pointer ${
-                currentGender === 'all'
-                  ? 'bg-[#111111] text-white'
-                  : 'bg-white border border-[#cacacb] text-[#111111] hover:border-[#111111]'
-              }`}
-            >
-              종합 베스트 (ALL)
-            </button>
-            <button
-              onClick={() => setCurrentGender('women')}
-              className={`px-4 py-1.5 rounded-full text-xs font-medium tracking-normal transition-all cursor-pointer ${
-                currentGender === 'women'
-                  ? 'bg-[#111111] text-white'
-                  : 'bg-white border border-[#cacacb] text-[#111111] hover:border-[#111111]'
-              }`}
-            >
-              여성 베스트 (WOMEN)
-            </button>
-            <button
-              onClick={() => setCurrentGender('men')}
-              className={`px-4 py-1.5 rounded-full text-xs font-medium tracking-normal transition-all cursor-pointer ${
-                currentGender === 'men'
-                  ? 'bg-[#111111] text-white'
-                  : 'bg-white border border-[#cacacb] text-[#111111] hover:border-[#111111]'
-              }`}
-            >
-              남성 베스트 (MEN)
-            </button>
-          </div>
-        </div>
-
-        {/* Subcategories */}
-        <div className="flex flex-col sm:flex-row sm:items-start space-y-2 sm:space-y-0">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#707072] w-24 shrink-0 pt-1.5">
-            CATEGORY
-          </span>
-          <div className="flex flex-wrap gap-1.5 sm:gap-2 text-xs font-medium">
-            {subcategories.map((sub) => {
-              const isActive = sub.id === currentCategory;
-              return (
-                <button
-                  key={sub.id}
-                  onClick={() => setCurrentCategory(sub.id)}
-                  className={`px-4 py-1.5 rounded-full transition-all cursor-pointer ${
-                    isActive
-                      ? 'bg-[#111111] text-white'
-                      : 'bg-white text-[#111111] border border-[#cacacb] hover:border-[#111111]'
-                  }`}
-                >
-                  {sub.label}
-                </button>
-              );
-            })}
-          </div>
-        </div>
       </div>
 
       {/* Count & Status */}
@@ -194,7 +114,7 @@ export const BestPage: React.FC<BestPageProps> = ({
         <div>
           <span>RANKING: </span>
           <span className="text-[#111111] font-semibold uppercase">
-            BEST TOP 50 &gt; {currentGender.toUpperCase()} &gt; {activeCategoryObj?.label || '전체'}
+            BEST TOP 50 &gt; ALL &gt; 전체
           </span>
         </div>
         <div className="text-[#111111] font-medium">

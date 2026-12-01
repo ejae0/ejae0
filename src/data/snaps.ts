@@ -73,7 +73,7 @@ export const SNAP_LOOKS: SnapLook[] = [
     modelInfo: '182cm · 72kg · 상의 L / 하의 L',
     location: '한남동 카페거리',
     likes: 1290,
-    description: '기능성 타슬란 원단의 유틸리티 쉘 자켓과 루즈한 테이퍼드 치노에 살로몬 XT-6를 매치한 대표적인 시티 고프코어 스타일링.',
+    description: '기능성 타슬란 원단의 유틸리티 쉘 자켓과 루즈한 테이퍼드 치노에 테라 트레일 TX-6를 매치한 대표적인 시티 고프코어 스타일링.',
     hotspots: [
       {
         id: 'hs-2-outer',
@@ -150,7 +150,7 @@ export const SNAP_LOOKS: SnapLook[] = [
     modelInfo: '175cm / 173cm · 26FW 쇼케이스 룩북',
     location: '문래동 창작촌',
     likes: 1540,
-    description: '마틴킴 특유의 메탈릭 하드웨어와 디스트레스드 레더 자켓으로 완성한 자유롭고 거친 인더스트리얼 스트릿 룩.',
+    description: '코마 스튜디오 특유의 메탈릭 하드웨어와 디스트레스드 레더 자켓으로 완성한 자유롭고 거친 인더스트리얼 스트릿 룩.',
     hotspots: [
       {
         id: 'hs-4-cardcase',
@@ -182,8 +182,8 @@ export const SNAP_LOOKS: SnapLook[] = [
     styleLabel: '미니멀 (Minimal)',
     gender: 'women',
     image: `${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`,
-    modelInfo: '170cm · 50kg · 던스트 룩북 스튜디오',
-    location: '한남동 던스트 쇼룸',
+    modelInfo: '170cm · 50kg · 베르 스튜디오 룩북',
+    location: '한남동 베르 스튜디오 쇼룸',
     likes: 1110,
     description: '고급스러운 차콜 멜란지 울 코트와 실키한 셔츠 레이어드로 연출한 군더더기 없는 도회적 미니멀리즘.',
     hotspots: [

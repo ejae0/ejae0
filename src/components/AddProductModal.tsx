@@ -241,7 +241,7 @@ export const AddProductModal: React.FC<AddProductModalProps> = ({
                 type="text"
                 value={brand}
                 onChange={(e) => setBrand(e.target.value)}
-                placeholder="예: MILLO, DUNST, MARDI MERCREDI"
+                placeholder="예: KOMA STUDIO, VERRE STUDIO, FLEUR STUDIO"
                 required
                 className="w-full text-xs px-4 py-2 border border-[#cacacb] rounded-full focus:outline-none focus:border-[#111111]"
               />

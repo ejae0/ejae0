@@ -24,7 +24,7 @@ export interface UserProfile {
   updatedAt?: unknown;
 }
 
-export type PromoCodeKey = 'WELCOME15' | 'MONODAY15' | 'MATINKIM15' | 'SPRING10' | 'FIRST5000';
+export type PromoCodeKey = 'WELCOME15' | 'MONODAY15' | 'KOMA15' | 'SPRING10' | 'FIRST5000';
 
 export interface UserCoupon {
   id: string;
@@ -134,10 +134,10 @@ export const PROMO_CATALOG: Record<PromoCodeKey, PromoTemplate> = {
     minOrderAmount: 50000,
     expiresAt: '2026-12-31',
   },
-  MATINKIM15: {
-    code: 'MATINKIM15',
-    title: 'MATIN KIM 브랜드 PT 15% 단독 쿠폰',
-    description: '마틴킴 프레젠테이션 이슈 기념 단독 할인',
+  KOMA15: {
+    code: 'KOMA15',
+    title: 'KOMA STUDIO 브랜드 PT 15% 단독 쿠폰',
+    description: '코마 스튜디오 프레젠테이션 이슈 기념 단독 할인',
     discountType: 'percent',
     discountValue: 15,
     minOrderAmount: 50000,

@@ -37,9 +37,9 @@ const SHOWCASE_SECTIONS: ShowcaseSectionConfig[] = [
   },
   {
     type: 'brand',
-    id: 'dunst',
-    brand: 'DUNST',
-    title: 'DUNST'
+    id: 'verre-studio',
+    brand: 'VERRE STUDIO',
+    title: 'VERRE STUDIO'
   },
   {
     type: 'category',
@@ -49,9 +49,9 @@ const SHOWCASE_SECTIONS: ShowcaseSectionConfig[] = [
   },
   {
     type: 'brand',
-    id: 'matin-kim',
-    brand: 'Matin Kim',
-    title: 'MATIN KIM'
+    id: 'koma-studio',
+    brand: 'KOMA STUDIO',
+    title: 'KOMA STUDIO'
   },
   {
     type: 'category',
@@ -61,9 +61,9 @@ const SHOWCASE_SECTIONS: ShowcaseSectionConfig[] = [
   },
   {
     type: 'brand',
-    id: 'low-classic',
-    brand: 'LOW CLASSIC',
-    title: 'LOW CLASSIC'
+    id: 'mono-form',
+    brand: 'MONO FORM',
+    title: 'MONO FORM'
   },
   {
     type: 'category',
@@ -73,9 +73,9 @@ const SHOWCASE_SECTIONS: ShowcaseSectionConfig[] = [
   },
   {
     type: 'brand',
-    id: 'andersson-bell',
-    brand: 'ANDERSSON BELL',
-    title: 'ANDERSSON BELL'
+    id: 'norde-atelier',
+    brand: 'NORDE ATELIER',
+    title: 'NORDE ATELIER'
   }
 ];
 

@@ -40,7 +40,7 @@ export const PTModal: React.FC<PTModalProps> = ({
               <span>MONO:DAY BRAND PRESENTATION PT #12</span>
             </div>
             <h2 className="font-display text-3xl sm:text-4xl uppercase text-white tracking-tight leading-[0.9]">
-              MATIN KIM : 26FW Showcase Film
+              KOMA STUDIO : 26FW Showcase Film
             </h2>
           </div>
         </div>
@@ -50,7 +50,7 @@ export const PTModal: React.FC<PTModalProps> = ({
           <div className="relative aspect-video w-full overflow-hidden bg-black border border-[#39393b] group rounded-none">
             <img
               src={`${import.meta.env.BASE_URL}src/assets/images/pt_matin_kim_campaign_1793684668781.jpg`}
-              alt="Matin Kim Film Player"
+              alt="Koma Studio Film Player"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover opacity-80"
             />
@@ -82,7 +82,7 @@ export const PTModal: React.FC<PTModalProps> = ({
               "자연스럽고 편안하지만, 결코 평범하지 않은 실루엣"
             </h4>
             <p>
-              이번 26FW 프레젠테이션에서 마틴킴은 브랜드 고유의 인더스트리얼 메탈 감성을 가벼운 스프링 패브릭과 접목했습니다.
+              이번 26FW 프레젠테이션에서 코마 스튜디오는 브랜드 고유의 인더스트리얼 메탈 감성을 가벼운 스프링 패브릭과 접목했습니다.
               해체된 라이더 레더 라펠, 정밀하게 레이저 각인된 메탈 버클, 그리고 일상의 편안함을 보장하는 오버핏 구조가 어우러집니다.
             </p>
           </div>
@@ -93,13 +93,13 @@ export const PTModal: React.FC<PTModalProps> = ({
               <span className="text-[10px] font-mono uppercase tracking-widest text-[#9e9ea0] font-medium block mb-1">
                 LIMITED PT GIFT COUPON
               </span>
-              <h5 className="text-sm font-semibold text-white">마틴킴 26FW 전 상품 15% 추가 할인 기프트</h5>
+              <h5 className="text-sm font-semibold text-white">코마 스튜디오 26FW 전 상품 15% 추가 할인 기프트</h5>
               <p className="text-xs text-[#cacacb] mt-0.5">
                 기프트 쿠폰함으로 즉시 지급 · 장바구니 및 결제 시 선택 적용
               </p>
             </div>
             <button
-              onClick={() => onClaimGiftCoupon('MATINKIM15')}
+              onClick={() => onClaimGiftCoupon('KOMA15')}
               disabled={giftStatus === 'used'}
               className={`text-xs font-medium px-5 py-2.5 rounded-full tracking-wider uppercase transition-all flex items-center space-x-2 shrink-0 cursor-pointer active:scale-95 ${
                 giftStatus === 'used'
@@ -137,7 +137,7 @@ export const PTModal: React.FC<PTModalProps> = ({
             }}
             className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-white text-[#111111] px-7 py-3 rounded-full text-xs font-semibold tracking-wider uppercase hover:bg-[#f5f5f5] transition-all cursor-pointer active:scale-95 shadow-sm"
           >
-            <span>마틴킴 PT 컬렉션 쇼핑하기</span>
+            <span>코마 스튜디오 PT 컬렉션 쇼핑하기</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>

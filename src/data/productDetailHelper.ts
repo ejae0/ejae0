@@ -181,7 +181,7 @@ const DETAIL_IMAGE_POOLS = {
 // Realistic Korean reviews pool
 const REVIEW_COMMENTS = [
   {
-    content: "배송도 하루 만에 칼같이 도착하고 실물 퀄리티가 사진보다 훨씬 뛰어납니다! 원단이 탄탄해서 세탁 후에도 목 늘어남이나 변형이 전혀 없고 핏이 예술이에요. 무신사 랭킹 믿고 사길 잘했습니다.",
+    content: "배송도 하루 만에 칼같이 도착하고 실물 퀄리티가 사진보다 훨씬 뛰어납니다! 원단이 탄탄해서 세탁 후에도 목 늘어남이나 변형이 전혀 없고 핏이 예술이에요. MONO:DAY 랭킹 믿고 사길 잘했습니다.",
     tags: ["품질 만족", "배송 빠름", "정사이즈"],
     rating: 5
   },

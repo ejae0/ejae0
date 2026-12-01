@@ -166,7 +166,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             </span>
             {product.musinsaCategoryCode && (
               <span className="hidden sm:inline-block bg-[#f5f5f5] text-[#707072] px-2.5 py-0.5 rounded-full text-[11px] font-mono">
-                무신사 코드: {product.musinsaCategoryCode}
+                카테고리 코드: {product.musinsaCategoryCode}
               </span>
             )}
           </div>

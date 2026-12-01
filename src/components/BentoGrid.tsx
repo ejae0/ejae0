@@ -44,12 +44,12 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4 sm:gap-6 auto-rows-[280px]">
         {/* Bento Card 1: Large Campaign Tile (Nike campaign-tile: full-bleed image + white pill anchored bottom-left) */}
         <div
-          onClick={() => onSelectBrand('DUNST')}
+          onClick={() => onSelectBrand('VERRE STUDIO')}
           className="group relative md:col-span-2 md:row-span-2 bg-[#111111] cursor-pointer overflow-hidden rounded-none"
         >
           <img
             src={`${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`}
-            alt="Dunst Editorial Focus"
+            alt="Verre Studio Editorial Focus"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
           />
@@ -58,7 +58,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
               WEEKLY BRAND FOCUS
             </span>
             <h3 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase leading-[0.9] tracking-tight mb-2 text-white">
-              DUNST : CLASSIC &amp; MODERN
+              VERRE STUDIO : CLASSIC &amp; MODERN
             </h3>
             <p className="text-xs sm:text-sm text-white/80 font-normal mb-5 line-clamp-2 leading-relaxed">
               비대칭 컷팅과 고급스러운 울 블렌드 소재의 모던 트렌치 라이너 컬렉션. 지금 바로 만나보세요.
@@ -78,7 +78,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
           <div className="w-full sm:w-1/2 h-44 sm:h-full overflow-hidden relative">
             <img
               src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop"
-              alt="Mardi Mercredi Flower Collection"
+              alt="Fleur Studio Flower Collection"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700 ease-out"
             />
@@ -89,7 +89,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
                 TREND ESSENTIAL
               </span>
               <h4 className="text-base font-semibold text-white mt-1">
-                MARDI MERCREDI FLOWER
+                FLEUR STUDIO FLOWER
               </h4>
               <p className="text-xs text-[#cacacb] font-normal mt-1.5 leading-relaxed break-keep">
                 위트 있는 시그니처 프렌치 그래픽 라인업과 26FW 컬러웨이.
