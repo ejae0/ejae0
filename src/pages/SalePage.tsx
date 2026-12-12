@@ -411,22 +411,23 @@ export const SalePage: React.FC<SalePageProps> = ({
                   {item.name}
                 </h3>
 
-                <div className="text-[11px] text-[#707072] truncate">
-                  {item.regularDiscount && item.regularDiscount > 0
-                    ? `평소 ${item.regularDiscount}% 할인 → 타임세일 ${item.discount}%`
-                    : `정가 판매 상품 → 타임세일 ${item.discount}%`}
-                </div>
-
-                <div className="flex items-baseline space-x-2 pt-0.5">
-                  <span className="text-sm font-medium text-[#d30005] tabular-nums">
-                    ₩{formattedPrice}
-                  </span>
-                  <span className="text-xs text-[#707072] line-through tabular-nums">
-                    ₩{originalPrice}
-                  </span>
-                  <span className="text-xs text-[#d30005] font-medium">
-                    {item.discount}% off
-                  </span>
+                <div className="pt-0.5">
+                  <div className="flex items-baseline space-x-2">
+                    <span className="text-sm font-medium text-[#d30005] tabular-nums">
+                      ₩{formattedPrice}
+                    </span>
+                    <span className="text-xs text-[#707072] line-through tabular-nums">
+                      ₩{originalPrice}
+                    </span>
+                    <span className="text-xs text-[#d30005] font-medium">
+                      {item.discount}% off
+                    </span>
+                  </div>
+                  <div className="text-[11px] text-[#707072] truncate leading-tight mt-0.5">
+                    {item.regularDiscount && item.regularDiscount > 0
+                      ? `평소 ${item.regularDiscount}% 할인 → 타임세일 ${item.discount}%`
+                      : `정가 판매 상품 → 타임세일 ${item.discount}%`}
+                  </div>
                 </div>
               </div>
             </div>

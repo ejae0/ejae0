@@ -776,7 +776,11 @@ function AppContent() {
       />
 
       {/* Toast Notification Container */}
-      <ToastContainer toasts={toasts} onRemove={removeToast} />
+      <ToastContainer
+        toasts={toasts}
+        onRemove={removeToast}
+        isSideDrawerOpen={isWishlistOpen || isCartOpen}
+      />
     </div>
   );
 }

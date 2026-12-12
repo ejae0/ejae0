@@ -112,10 +112,7 @@ export const BestPage: React.FC<BestPageProps> = ({
       {/* Count & Status */}
       <div className="flex justify-between items-center pt-2 mb-3 text-xs text-[#707072]">
         <div>
-          <span>RANKING: </span>
-          <span className="text-[#111111] font-semibold uppercase">
-            BEST TOP 50 &gt; ALL &gt; 전체
-          </span>
+          <span>RANKING</span>
         </div>
         <div className="text-[#111111] font-medium">
           <span>{bestProducts.length} ITEMS RANKED</span>

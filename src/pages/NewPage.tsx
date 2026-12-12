@@ -41,8 +41,6 @@ export const NewPage: React.FC<NewPageProps> = ({
       return 0;
     });
 
-  const activeCategoryObj = subcategories.find((s) => s.id === currentCategory);
-
   const getColorHex = (colorName: string) => {
     const lower = colorName.toLowerCase();
     if (lower.includes('black')) return '#111111';
@@ -146,12 +144,7 @@ export const NewPage: React.FC<NewPageProps> = ({
 
       {/* Info Status */}
       <div className="flex justify-between items-center pt-1.5 mb-2.5 text-xs text-[#707072]">
-        <div>
-          <span>FILTER: </span>
-          <span className="text-[#111111] font-semibold uppercase">
-            NEW 26FW &gt; {currentGender.toUpperCase()} &gt; {activeCategoryObj?.label || '전체'}
-          </span>
-        </div>
+        <div>NEW</div>
         <div className="text-[#111111] font-medium">
           <span>{newProducts.length} NEW ARRIVALS</span>
         </div>
