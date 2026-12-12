@@ -204,7 +204,7 @@ export const FooterInfoModal: React.FC<FooterInfoModalProps> = ({
                       </span>
                       <h6 className="text-sm font-semibold text-[#111111]">{role.title}</h6>
                       <p className="text-[11px] text-[#007d48] font-medium">{role.type}</p>
-                      <p className="text-[#707072]">{role.desc}</p>
+                      <p className="text-[#707072] break-keep text-pretty">{role.desc}</p>
                     </div>
                   ))}
                 </div>

@@ -15,20 +15,11 @@ interface FooterProps {
 export const Footer: React.FC<FooterProps> = ({
   brands = [],
   onGoHome,
-  onGoBrandStory,
-  onGoPT,
   onSelectBrand,
   onGoShopAll,
   onOpenCustomerService,
-  onShowToast,
 }) => {
   const [activeModal, setActiveModal] = useState<FooterModalType>(null);
-
-  const handleSocialClick = (channel: string) => {
-    if (onShowToast) {
-      onShowToast(`MONO:DAY 공식 ${channel} (@monoday_official) 채널을 준비 중입니다.`, 'info');
-    }
-  };
 
   return (
     <>
@@ -54,6 +45,12 @@ export const Footer: React.FC<FooterProps> = ({
                 MONO:DAY는 독보적인 라이프스타일 감각을 바탕으로, 브랜드의 취향과
                 <br />
                 이야기를 제안하는 에디토리얼 커머스 플랫폼입니다.
+                <br />
+                <span className="text-[#9e9ea0]">
+                  (해당 사이트는 Google AI Studio를 통해 제작되었습니다.
+                  <br />
+                  실제 입점된 브랜드는 가상의 브랜드 이며, 상품 또한 실제로 판매하지 않습니다.)
+                </span>
               </p>
               <div className="pt-2 text-[11px] text-[#9e9ea0] space-y-1 font-normal">
                 <p>주식회사 모노데이 | 대표이사: 이재영 | 사업자등록번호: 111-11-11111</p>
@@ -95,24 +92,6 @@ export const Footer: React.FC<FooterProps> = ({
                 About MONO:DAY
               </h4>
               <ul className="text-xs text-[#707072] space-y-2 font-normal">
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => onGoBrandStory?.()}
-                    className="hover:text-[#111111] transition-colors cursor-pointer text-left"
-                  >
-                    브랜드 스토리
-                  </button>
-                </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => onGoPT?.()}
-                    className="hover:text-[#111111] transition-colors cursor-pointer text-left"
-                  >
-                    PT 프레젠테이션
-                  </button>
-                </li>
                 <li>
                   <button
                     type="button"
@@ -183,29 +162,6 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Bottom Fine Print Row (Nike utility-xs #707072) */}
           <div className="pt-6 flex flex-col md:flex-row md:items-center justify-between text-[11px] text-[#707072] font-normal space-y-2 md:space-y-0">
             <p>© 2026 MONO:DAY Inc. All rights reserved. Editorial Commerce Platform.</p>
-            <div className="flex space-x-6 text-[11px]">
-              <button
-                type="button"
-                onClick={() => handleSocialClick('INSTAGRAM')}
-                className="hover:text-[#111111] cursor-pointer transition-colors"
-              >
-                INSTAGRAM
-              </button>
-              <button
-                type="button"
-                onClick={() => handleSocialClick('YOUTUBE')}
-                className="hover:text-[#111111] cursor-pointer transition-colors"
-              >
-                YOUTUBE
-              </button>
-              <button
-                type="button"
-                onClick={() => handleSocialClick('PINTEREST')}
-                className="hover:text-[#111111] cursor-pointer transition-colors"
-              >
-                PINTEREST
-              </button>
-            </div>
           </div>
         </div>
       </footer>
