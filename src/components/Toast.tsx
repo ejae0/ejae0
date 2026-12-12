@@ -25,7 +25,7 @@ export const ToastContainer: React.FC<ToastProps> = ({
       className={`fixed bottom-6 z-[60] flex flex-col space-y-2 pointer-events-none transition-all duration-300 ${
         isSideDrawerOpen
           ? 'left-4 sm:left-6 md:left-auto md:right-[calc(28rem+1.5rem)] w-[calc(100vw-2rem)] sm:w-auto max-w-sm md:max-w-[min(24rem,calc(100vw-30.5rem))] md:items-end'
-          : 'right-6 max-w-sm w-full px-4 sm:px-0'
+          : 'right-4 left-4 sm:left-auto sm:right-6 max-w-sm sm:w-full items-end'
       }`}
     >
       {toasts.map((toast) => (

@@ -155,18 +155,18 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
       <div className="bg-white w-full max-w-5xl rounded-none shadow-2xl overflow-hidden relative my-auto border border-[#cacacb] flex flex-col max-h-[94vh]">
         {/* Sticky Top Header Bar */}
-        <div className="flex items-center justify-between px-6 py-4 border-b border-[#e5e5e5] bg-white shrink-0 z-30">
-          <div className="flex items-center space-x-3">
-            <span className="text-xs font-mono font-medium tracking-widest text-[#707072] uppercase">
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-6 py-3.5 sm:py-4 border-b border-[#e5e5e5] bg-white shrink-0 z-30">
+          <div className="flex items-center space-x-2 sm:space-x-3 min-w-0">
+            <span className="text-xs font-mono font-medium tracking-widest text-[#707072] uppercase shrink-0">
               {product.brand}
             </span>
-            <span className="text-[#cacacb]">/</span>
-            <span className="text-xs font-medium text-[#111111]">
+            <span className="text-[#cacacb] shrink-0">/</span>
+            <span className="text-xs font-medium text-[#111111] truncate">
               {categoryNameMap[product.category] || product.category}
             </span>
           </div>
 
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-2 shrink-0">
             <button
               onClick={() => onToggleWishlist(product.id)}
               className="w-9 h-9 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center transition-colors cursor-pointer text-[#111111]"
@@ -191,7 +191,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
         {/* Modal Scrollable Body */}
         <div className="overflow-y-auto flex-1">
           {/* Section 1: Top Hero Gallery & Purchase Module (2-Column Grid) */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 p-6 md:p-8 border-b border-[#e5e5e5]">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 p-4 sm:p-6 md:p-8 border-b border-[#e5e5e5]">
             {/* Gallery (Left: 7 cols) */}
             <div className="md:col-span-7 flex flex-col space-y-3">
               {/* Main Image (Nike product-card-image: #f5f5f5 square, rounded 0px) */}
@@ -263,7 +263,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 </h1>
 
                 {/* Rating & Review counter */}
-                <div className="flex items-center space-x-3 mt-2.5 text-xs text-[#707072]">
+                <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 mt-2.5 text-xs text-[#707072]">
                   <div className="flex items-center text-[#111111] font-medium">
                     <Star className="w-3.5 h-3.5 fill-[#111111] text-[#111111] mr-1" />
                     <span>{product.rating}</span>
@@ -281,7 +281,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
                 {/* Price (Nike sale styling) */}
                 <div className="mt-4 border-t border-b border-[#e5e5e5] py-3.5 space-y-1">
-                  <div className="flex items-baseline space-x-3">
+                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <span className="text-2xl sm:text-3xl font-medium text-[#111111] tabular-nums">
                       ₩{formattedPrice}
                     </span>
@@ -412,60 +412,60 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
           </div>
 
           {/* Section 2: Full Sticky Tabs Navigation */}
-          <div className="sticky top-0 z-20 bg-white border-b border-[#e5e5e5] px-6 sm:px-8">
-            <div className="flex space-x-8 text-xs font-medium tracking-normal">
+          <div className="sticky top-0 z-20 bg-white border-b border-[#e5e5e5] px-4 sm:px-8 overflow-x-auto">
+            <div className="flex space-x-5 sm:space-x-8 text-xs font-medium tracking-normal min-w-max">
               <button
                 onClick={() => setActiveTab('editorial')}
-                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 ${
+                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 whitespace-nowrap shrink-0 ${
                   activeTab === 'editorial'
                     ? 'border-[#111111] text-[#111111] font-semibold'
                     : 'border-transparent text-[#707072] hover:text-[#111111]'
                 }`}
               >
-                <Layers className="w-4 h-4" />
+                <Layers className="w-4 h-4 shrink-0" />
                 <span>상품 설명 &amp; 상세 룩북 ({specs.descriptionImages.length})</span>
               </button>
 
               <button
                 onClick={() => setActiveTab('measurements')}
-                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 ${
+                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 whitespace-nowrap shrink-0 ${
                   activeTab === 'measurements'
                     ? 'border-[#111111] text-[#111111] font-semibold'
                     : 'border-transparent text-[#707072] hover:text-[#111111]'
                 }`}
               >
-                <Ruler className="w-4 h-4" />
+                <Ruler className="w-4 h-4 shrink-0" />
                 <span>사이즈 실수치 표 (실측 cm)</span>
               </button>
 
               <button
                 onClick={() => setActiveTab('reviews')}
-                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 ${
+                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 whitespace-nowrap shrink-0 ${
                   activeTab === 'reviews'
                     ? 'border-[#111111] text-[#111111] font-semibold'
                     : 'border-transparent text-[#707072] hover:text-[#111111]'
                 }`}
               >
-                <MessageSquare className="w-4 h-4" />
+                <MessageSquare className="w-4 h-4 shrink-0" />
                 <span>구매자 리뷰 ({combinedReviews.length})</span>
               </button>
 
               <button
                 onClick={() => setActiveTab('shipping')}
-                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 ${
+                className={`py-3.5 transition-all border-b-2 cursor-pointer flex items-center space-x-1.5 whitespace-nowrap shrink-0 ${
                   activeTab === 'shipping'
                     ? 'border-[#111111] text-[#111111] font-semibold'
                     : 'border-transparent text-[#707072] hover:text-[#111111]'
                 }`}
               >
-                <Truck className="w-4 h-4" />
+                <Truck className="w-4 h-4 shrink-0" />
                 <span>배송 &amp; 교환 안내</span>
               </button>
             </div>
           </div>
 
           {/* Section 3: Tab Content Panes */}
-          <div className="p-6 md:p-8 max-w-4xl mx-auto space-y-10">
+          <div className="p-4 sm:p-6 md:p-8 max-w-4xl mx-auto space-y-10">
             {/* TAB 1: EDITORIAL & DETAIL IMAGES */}
             {activeTab === 'editorial' && (
               <div className="space-y-8">
@@ -588,7 +588,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     <thead className="bg-[#f5f5f5] text-[#111111] font-semibold border-b border-[#e5e5e5]">
                       <tr>
                         {specs.sizeColumns.map((col, idx) => (
-                          <th key={idx} className="p-3.5 tracking-wider">
+                          <th key={idx} className="p-3 sm:p-3.5 tracking-wider whitespace-nowrap">
                             {col}
                           </th>
                         ))}
@@ -614,7 +614,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                             }`}
                           >
                             {specs.sizeColumns.map((col, cIdx) => (
-                              <td key={cIdx} className="p-3.5">
+                              <td key={cIdx} className="p-3 sm:p-3.5 whitespace-nowrap">
                                 {cIdx === 0 && isCurrentSize && (
                                   <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#111111] mr-2" />
                                 )}
@@ -680,9 +680,9 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             {/* TAB 3: REVIEWS & RATINGS */}
             {activeTab === 'reviews' && (
               <div className="space-y-6">
-                <div className="bg-[#f5f5f5] p-6 border border-[#e5e5e5] rounded-none flex flex-col md:flex-row items-center justify-between gap-6">
-                  <div className="flex items-center space-x-5">
-                    <div className="text-center pr-6 border-r border-[#e5e5e5]">
+                <div className="bg-[#f5f5f5] p-4 sm:p-6 border border-[#e5e5e5] rounded-none flex flex-col md:flex-row items-center justify-between gap-6">
+                  <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 sm:gap-5 w-full md:w-auto">
+                    <div className="text-center pb-4 sm:pb-0 sm:pr-6 border-b sm:border-b-0 sm:border-r border-[#e5e5e5] w-full sm:w-auto shrink-0">
                       <span className="text-3xl font-medium text-[#111111] block">
                         {product.rating}
                       </span>
@@ -696,11 +696,11 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                       </span>
                     </div>
 
-                    <div className="space-y-1 text-xs">
-                      <p className="font-semibold text-[#111111]">
+                    <div className="space-y-1 text-xs text-center sm:text-left">
+                      <p className="font-semibold text-[#111111] break-keep">
                         구매 고객의 {specs.satisfactionRate}%가 이 상품을 강력 추천합니다.
                       </p>
-                      <p className="text-[#707072]">
+                      <p className="text-[#707072] break-keep">
                         원단 품질 만족도 97% · 사이즈 적합도 94% · 배송 신속도 99%
                       </p>
                     </div>
@@ -789,8 +789,8 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                       key={rev.id}
                       className="p-5 border border-[#e5e5e5] bg-white rounded-none space-y-3"
                     >
-                      <div className="flex items-center justify-between border-b border-[#e5e5e5] pb-3">
-                        <div className="flex items-center space-x-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#e5e5e5] pb-3">
+                        <div className="flex flex-wrap items-center gap-2">
                           <span className="text-xs font-semibold text-[#111111]">{rev.author}</span>
                           <span className="text-[10px] bg-[#f5f5f5] text-[#707072] px-2 py-0.5 rounded-full font-mono">
                             {rev.level}

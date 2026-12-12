@@ -488,7 +488,7 @@ export const MyPage: React.FC<MyPageProps> = ({
         {guestTab === 'auth' ? (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Left Editorial Benefits */}
-            <div className="lg:col-span-6 bg-[#111111] text-white p-8 sm:p-12 flex flex-col justify-between space-y-8">
+            <div className="lg:col-span-6 bg-[#111111] text-white p-6 sm:p-10 flex flex-col justify-between space-y-8">
               <div className="space-y-4">
                 <span className="text-[11px] font-mono tracking-widest text-[#9e9ea0] uppercase">
                   MEMBERS ONLY BENEFITS
@@ -526,7 +526,7 @@ export const MyPage: React.FC<MyPageProps> = ({
             </div>
 
             {/* Right Login / Signup Card */}
-            <div className="lg:col-span-6 bg-[#f5f5f5] border border-[#e5e5e5] p-8 sm:p-12 flex flex-col justify-between space-y-6">
+            <div className="lg:col-span-6 bg-[#f5f5f5] border border-[#e5e5e5] p-6 sm:p-10 flex flex-col justify-between space-y-6">
               <div>
                 <div className="flex border-b border-[#cacacb] mb-6">
                   <button
@@ -559,7 +559,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                       ? 'MONO:DAY 회원 로그인'
                       : 'MONO:DAY 간편 회원가입'}
                   </h3>
-                  <p className="text-xs text-[#707072] leading-relaxed tracking-tight sm:whitespace-nowrap">
+                  <p className="text-xs text-[#707072] leading-relaxed tracking-tight break-keep">
                     {authMode === 'login'
                       ? '간편 로그인 후 주문내역, 쿠폰, 후기, 고객센터를 바로 이용하세요.'
                       : '간편 가입 즉시 완료되며 웰컴 15% 쿠폰 2종이 자동 발급됩니다.'}
@@ -624,14 +624,14 @@ export const MyPage: React.FC<MyPageProps> = ({
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-[#e5e5e5] flex items-center justify-between text-[11px] text-[#707072]">
+              <div className="pt-6 border-t border-[#e5e5e5] flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#707072]">
                 <span className="flex items-center space-x-1.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-[#111111]" />
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#111111] shrink-0" />
                   <span>Firebase 보안 인증 기반 개인정보 보호</span>
                 </span>
                 <button
                   onClick={() => setGuestTab('cs')}
-                  className="underline text-[#111111] cursor-pointer"
+                  className="underline text-[#111111] cursor-pointer shrink-0"
                 >
                   비회원 고객센터 안내
                 </button>
@@ -760,8 +760,8 @@ export const MyPage: React.FC<MyPageProps> = ({
   if (user && needsRegistration) {
     return (
       <div className="max-w-2xl mx-auto px-4 sm:px-8 py-12 sm:py-16">
-        <div className="border border-[#cacacb] bg-white p-8 sm:p-10 space-y-6">
-          <div className="flex items-start justify-between border-b border-[#e5e5e5] pb-5">
+        <div className="border border-[#cacacb] bg-white p-6 sm:p-10 space-y-6">
+          <div className="flex flex-wrap items-start justify-between gap-3 border-b border-[#e5e5e5] pb-5">
             <div>
               <span className="text-[11px] font-mono tracking-widest text-[#007d48] uppercase font-semibold">
                 STEP 2 / MEMBER REGISTRATION
@@ -979,16 +979,16 @@ export const MyPage: React.FC<MyPageProps> = ({
       {/* TAB 1: 주문내역 */}
       {activeTab === 'orders' && (
         <section className="space-y-6">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <h2 className="text-lg font-semibold text-[#111111]">주문내역</h2>
-              <p className="text-xs text-[#707072] mt-0.5">
+              <p className="text-xs text-[#707072] mt-0.5 break-keep">
                 결제 완료된 주문의 배송 상태 확인, 주문 취소·반품 신청 및 후기 작성이 가능합니다.
               </p>
             </div>
             <button
               onClick={onNavigateShop}
-              className="px-4 py-2 bg-[#f5f5f5] hover:bg-[#e5e5e5] text-[#111111] rounded-full text-xs font-medium cursor-pointer"
+              className="self-start sm:self-auto shrink-0 px-4 py-2 bg-[#f5f5f5] hover:bg-[#e5e5e5] text-[#111111] rounded-full text-xs font-medium cursor-pointer"
             >
               쇼핑 계속하기
             </button>
@@ -1169,7 +1169,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                 접수하신 주문 취소 및 반품 진행 현황과 환불 금액을 확인할 수 있습니다.
               </p>
             </div>
-            <div className="flex space-x-2">
+            <div className="flex flex-wrap gap-2">
               {(['all', 'cancel', 'return'] as const).map((f) => (
                 <button
                   key={f}
@@ -1209,7 +1209,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                     className="border border-[#e5e5e5] bg-white p-5 sm:p-6 space-y-4"
                   >
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-[#e5e5e5]">
-                      <div className="flex items-center space-x-2.5">
+                      <div className="flex flex-wrap items-center gap-2">
                         <span
                           className={`text-[11px] px-3 py-1 rounded-full font-medium ${statusInfo.tone}`}
                         >
@@ -1379,7 +1379,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                     return (
                       <div
                         key={coupon.id}
-                        className={`border p-5 flex items-center justify-between gap-4 ${
+                        className={`border p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 ${
                           coupon.status === 'available'
                             ? isApplied
                               ? 'border-[#111111] bg-[#f5f5f5]'
@@ -1387,7 +1387,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                             : 'border-[#e5e5e5] bg-[#f5f5f5] opacity-70'
                         }`}
                       >
-                        <div className="space-y-1">
+                        <div className="space-y-1 min-w-0">
                           <div className="flex items-center space-x-2">
                             <span className="text-lg font-display text-[#d30005]">
                               {coupon.discountType === 'percent'
@@ -1413,7 +1413,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                         {coupon.status === 'available' && (
                           <button
                             onClick={() => onApplyPromoCode(coupon.code)}
-                            className={`px-4 py-2 rounded-full text-xs font-medium shrink-0 cursor-pointer transition-colors ${
+                            className={`self-start sm:self-auto px-4 py-2 rounded-full text-xs font-medium shrink-0 cursor-pointer transition-colors ${
                               isApplied
                                 ? 'bg-[#007d48] text-white'
                                 : 'bg-[#111111] hover:bg-black text-white'
@@ -1448,7 +1448,7 @@ export const MyPage: React.FC<MyPageProps> = ({
                 setReviewContent('');
                 setShowReviewForm((prev) => !prev);
               }}
-              className="inline-flex items-center space-x-1.5 px-5 py-2.5 bg-[#111111] hover:bg-black text-white rounded-full text-xs font-medium cursor-pointer"
+              className="self-start sm:self-auto shrink-0 inline-flex items-center space-x-1.5 px-5 py-2.5 bg-[#111111] hover:bg-black text-white rounded-full text-xs font-medium cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>{showReviewForm ? '작성 닫기' : '새 후기 작성하기'}</span>
@@ -1806,8 +1806,8 @@ export const MyPage: React.FC<MyPageProps> = ({
                         key={inq.id}
                         className="border border-[#e5e5e5] bg-white p-5 space-y-2.5"
                       >
-                        <div className="flex items-center justify-between gap-2">
-                          <div className="flex items-center space-x-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex flex-wrap items-center gap-1.5">
                             <span
                               className={`text-[10px] px-2.5 py-0.5 rounded-full font-medium ${
                                 inq.status === '답변완료'
@@ -1976,7 +1976,7 @@ export const MyPage: React.FC<MyPageProps> = ({
               />
             </div>
 
-            <div className="pt-2 flex items-center justify-between">
+            <div className="pt-2 flex flex-wrap items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={handleLogout}

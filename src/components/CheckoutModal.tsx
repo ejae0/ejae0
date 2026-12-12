@@ -131,20 +131,20 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
       <div className="bg-white w-full max-w-xl rounded-none shadow-2xl overflow-hidden relative my-auto border border-[#cacacb] max-h-[92vh] flex flex-col">
         {/* Header */}
-        <div className="p-6 border-b border-[#e5e5e5] flex items-center justify-between">
+        <div className="p-4 sm:p-6 border-b border-[#e5e5e5] flex items-center justify-between gap-3">
           <h3 className="font-semibold text-base text-[#111111] tracking-normal">
             {confirmedOrderNumber ? 'Order Confirmed' : 'Order & Payment (주문 / 결제)'}
           </h3>
           <button
             onClick={confirmedOrderNumber ? handleFinish : onClose}
-            className="w-9 h-9 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
+            className="shrink-0 w-9 h-9 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Content Body */}
-        <div className="p-6 overflow-y-auto space-y-6 flex-1">
+        <div className="p-4 sm:p-6 overflow-y-auto space-y-6 flex-1">
           {confirmedOrderNumber ? (
             /* Order Confirmed Success Screen */
             <div className="text-center py-6 space-y-4">
@@ -159,18 +159,18 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                 배송 시작 시 안내 메시지가 전송됩니다.
               </p>
 
-              <div className="bg-[#f5f5f5] rounded-none p-5 border border-[#e5e5e5] text-left space-y-2 text-xs">
-                <div className="flex justify-between">
-                  <span className="text-[#707072]">주문 번호</span>
-                  <span className="font-mono font-medium text-[#111111]">{confirmedOrderNumber}</span>
+              <div className="bg-[#f5f5f5] rounded-none p-4 sm:p-5 border border-[#e5e5e5] text-left space-y-2 text-xs">
+                <div className="flex justify-between gap-4">
+                  <span className="text-[#707072] shrink-0">주문 번호</span>
+                  <span className="font-mono font-medium text-[#111111] text-right">{confirmedOrderNumber}</span>
                 </div>
-                <div className="flex justify-between">
-                  <span className="text-[#707072]">받는 분</span>
-                  <span className="font-medium text-[#111111]">{name} ({phone})</span>
+                <div className="flex justify-between gap-4">
+                  <span className="text-[#707072] shrink-0">받는 분</span>
+                  <span className="font-medium text-[#111111] text-right truncate">{name} ({phone})</span>
                 </div>
-                <div className="flex justify-between">
-                  <span className="text-[#707072]">배송 주소</span>
-                  <span className="font-medium text-[#111111] truncate max-w-[260px]">{address}</span>
+                <div className="flex justify-between gap-4">
+                  <span className="text-[#707072] shrink-0">배송 주소</span>
+                  <span className="font-medium text-[#111111] truncate text-right min-w-0">{address}</span>
                 </div>
                 <div className="flex justify-between border-t border-[#e5e5e5] pt-2 font-medium text-sm">
                   <span>최종 결제 금액</span>
@@ -224,7 +224,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                 <span className="text-xs font-semibold tracking-wider text-[#707072] uppercase block">
                   SHIPPING ADDRESS (배송 정보)
                 </span>
-                <div className="grid grid-cols-2 gap-3 text-xs">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                   <div>
                     <label className="block text-[#707072] mb-1">받는 분</label>
                     <input
@@ -271,7 +271,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
               {/* Gift Coupon Selection */}
               <div className="space-y-2.5 border-t border-[#e5e5e5] pt-5">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="text-xs font-semibold tracking-wider text-[#707072] uppercase flex items-center space-x-1.5">
                     <Gift className="w-3.5 h-3.5 text-[#d30005]" />
                     <span>GIFT COUPON (기프트 쿠폰 선택)</span>

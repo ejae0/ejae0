@@ -41,11 +41,11 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
       </div>
 
       {/* Bento Grid Layout (Nike editorial & campaign tiles: flat cards, zero shadow, pill buttons) */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4 sm:gap-6 auto-rows-[280px]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 auto-rows-auto lg:auto-rows-[280px]">
         {/* Bento Card 1: Large Campaign Tile (Nike campaign-tile: full-bleed image + white pill anchored bottom-left) */}
         <div
           onClick={() => onSelectBrand('VERRE STUDIO')}
-          className="group relative md:col-span-2 md:row-span-2 bg-[#111111] cursor-pointer overflow-hidden rounded-none"
+          className="group relative sm:col-span-2 lg:col-span-2 lg:row-span-2 min-h-[340px] sm:min-h-[400px] lg:min-h-0 bg-[#111111] cursor-pointer overflow-hidden rounded-none"
         >
           <img
             src={`${import.meta.env.BASE_URL}src/assets/images/editorial_bento_dunst_1793684669027.jpg`}
@@ -74,8 +74,8 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         </div>
 
         {/* Bento Card 2: Medium Collection Card */}
-        <div className="group relative md:col-span-2 md:row-span-1 bg-[#111111] text-white flex flex-col sm:flex-row overflow-hidden rounded-none border border-[#39393b]">
-          <div className="w-full sm:w-1/2 h-44 sm:h-full overflow-hidden relative">
+        <div className="group relative sm:col-span-2 lg:col-span-2 lg:row-span-1 bg-[#111111] text-white flex flex-col sm:flex-row overflow-hidden rounded-none border border-[#39393b]">
+          <div className="w-full sm:w-1/2 h-48 sm:h-full overflow-hidden relative">
             <img
               src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=800&auto=format&fit=crop"
               alt="Fleur Studio Flower Collection"
@@ -108,7 +108,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         </div>
 
         {/* Bento Card 3: Quick Add Highlight (Nike product-card style on #f5f5f5) */}
-        <div className="group relative md:col-span-1 md:row-span-1 bg-[#f5f5f5] p-5 flex flex-col justify-between border border-[#e5e5e5] rounded-none">
+        <div className="group relative sm:col-span-1 lg:col-span-1 lg:row-span-1 min-h-[260px] lg:min-h-0 bg-[#f5f5f5] p-5 flex flex-col justify-between border border-[#e5e5e5] rounded-none">
           <div className="flex justify-between items-start">
             <span className="text-[11px] font-medium tracking-widest text-[#707072] uppercase">
               ICONIC BAG
@@ -162,7 +162,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         {/* Bento Card 4: 26FW Style Palette & Curation Edit */}
         <div
           onClick={() => onSelectCategory('women', 'outer')}
-          className="group relative md:col-span-1 md:row-span-1 bg-[#f5f5f5] border border-[#e5e5e5] hover:border-[#111111] transition-colors p-6 flex flex-col justify-between rounded-none cursor-pointer"
+          className="group relative sm:col-span-1 lg:col-span-1 lg:row-span-1 min-h-[260px] lg:min-h-0 bg-[#f5f5f5] border border-[#e5e5e5] hover:border-[#111111] transition-colors p-6 flex flex-col justify-between rounded-none cursor-pointer"
         >
           <div className="space-y-3">
             <div className="flex items-center justify-between">

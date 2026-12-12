@@ -279,7 +279,7 @@ export const CategoryShowcaseSections: React.FC<CategoryShowcaseSectionsProps> =
 
           {/* Price */}
           <div className="pt-0.5">
-            <div className="flex items-baseline space-x-2">
+            <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
               {item.discount > 0 ? (
                 <>
                   <span className="text-sm font-medium text-[#d30005] tabular-nums">
@@ -323,16 +323,16 @@ export const CategoryShowcaseSections: React.FC<CategoryShowcaseSectionsProps> =
             id={sectionKey}
             className="max-w-[1440px] mx-auto px-6 sm:px-8"
           >
-            <div className="bg-white border border-[#e5e5e5] rounded-none p-6 sm:p-8 relative">
+            <div className="bg-white border border-[#e5e5e5] rounded-none p-4 sm:p-8 relative">
               {/* Section Header */}
-              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-[#e5e5e5]">
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-8 pb-4 border-b border-[#e5e5e5]">
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-medium text-[#111111] tracking-tight">
+                  <h2 className="text-xl sm:text-3xl font-medium text-[#111111] tracking-tight">
                     {section.title}
                   </h2>
                 </div>
 
-                <div className="flex items-center gap-3 self-start sm:self-auto">
+                <div className="flex flex-wrap items-center gap-2 sm:gap-3 self-start sm:self-auto">
                   {totalPages > 1 && (
                     <div className="flex items-center space-x-1.5">
                       <button
@@ -388,9 +388,9 @@ export const CategoryShowcaseSections: React.FC<CategoryShowcaseSectionsProps> =
                     type="button"
                     onClick={() => setSectionPage(sectionKey, currentPage - 1)}
                     aria-label="이전 상품 목록"
-                    className="absolute -left-3 sm:-left-5 top-[38%] -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-[#cacacb] hover:border-[#111111] hover:bg-[#111111] hover:text-white text-[#111111] shadow-md flex items-center justify-center transition-all cursor-pointer z-20 active:scale-95"
+                    className="absolute -left-2 sm:-left-5 top-[38%] -translate-y-1/2 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#cacacb] hover:border-[#111111] hover:bg-[#111111] hover:text-white text-[#111111] shadow-md flex items-center justify-center transition-all cursor-pointer z-20 active:scale-95"
                   >
-                    <ChevronLeft className="w-5 h-5" />
+                    <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
                   </button>
                 )}
 
@@ -399,9 +399,9 @@ export const CategoryShowcaseSections: React.FC<CategoryShowcaseSectionsProps> =
                     type="button"
                     onClick={() => setSectionPage(sectionKey, currentPage + 1)}
                     aria-label="더 많은 상품 보기"
-                    className="absolute -right-3 sm:-right-5 top-[38%] -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white border border-[#cacacb] hover:border-[#111111] hover:bg-[#111111] hover:text-white text-[#111111] shadow-md flex items-center justify-center transition-all cursor-pointer z-20 active:scale-95"
+                    className="absolute -right-2 sm:-right-5 top-[38%] -translate-y-1/2 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white border border-[#cacacb] hover:border-[#111111] hover:bg-[#111111] hover:text-white text-[#111111] shadow-md flex items-center justify-center transition-all cursor-pointer z-20 active:scale-95"
                   >
-                    <ChevronRight className="w-5 h-5" />
+                    <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
                   </button>
                 )}
               </div>

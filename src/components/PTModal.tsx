@@ -33,7 +33,7 @@ export const PTModal: React.FC<PTModalProps> = ({
         </button>
 
         {/* Modal Header */}
-        <div className="p-6 md:p-8 border-b border-[#39393b] flex items-center justify-between">
+        <div className="p-5 sm:p-6 md:p-8 pr-16 border-b border-[#39393b] flex items-center justify-between">
           <div>
             <div className="flex items-center space-x-2 text-[#cacacb] text-xs font-mono mb-1">
               <Sparkles className="w-3.5 h-3.5" />

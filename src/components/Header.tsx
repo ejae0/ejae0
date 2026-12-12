@@ -47,15 +47,15 @@ export const Header: React.FC<HeaderProps> = ({
     <>
       {/* UTILITY BAR (Nike utility-bar: bg #f5f5f5, text #111111, height ~36px, border-b #e5e5e5) */}
       {showBanner && (
-        <div className="bg-[#f5f5f5] text-[#111111] text-xs h-9 px-4 sm:px-8 flex items-center justify-between border-b border-[#e5e5e5] transition-all select-none">
-          <div className="flex-1 text-center flex items-center justify-center space-x-3 text-[12px] font-medium">
-            <span className="text-[#111111]">
+        <div className="bg-[#f5f5f5] text-[#111111] text-xs min-h-9 py-1.5 sm:py-1 px-3 sm:px-8 flex items-center justify-between gap-2 border-b border-[#e5e5e5] transition-all select-none">
+          <div className="flex-1 text-center flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[11px] sm:text-[12px] font-medium leading-snug">
+            <span className="text-[#111111] break-keep">
               MONO:DAY 26FW SEASON OPEN — 15% 시즌 오픈 기프트 쿠폰 &amp; 전 상품 무료 배송
             </span>
             <button
               onClick={handleGiftClick}
               disabled={seasonGiftStatus === 'used'}
-              className={`inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-medium transition-colors cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-medium transition-colors cursor-pointer ${
                 seasonGiftStatus === 'applied'
                   ? 'bg-[#111111] text-white border border-[#111111]'
                   : seasonGiftStatus === 'used'
@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
           <button
             onClick={() => setShowBanner(false)}
-            className="text-[#707072] hover:text-[#111111] transition-colors p-1 cursor-pointer"
+            className="shrink-0 text-[#707072] hover:text-[#111111] transition-colors p-1 cursor-pointer"
             aria-label="닫기"
           >
             <X className="w-3.5 h-3.5" />
@@ -249,47 +249,47 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Mobile Navigation Strip */}
-        <div className="md:hidden flex items-center justify-around border-t border-[#e5e5e5] py-2 px-2 bg-[#f5f5f5] text-xs font-medium tracking-wider overflow-x-auto">
+        <div className="md:hidden flex items-center justify-start sm:justify-around gap-1 sm:gap-2 border-t border-[#e5e5e5] py-2 px-3 sm:px-4 bg-[#f5f5f5] text-[11px] sm:text-xs font-medium tracking-wider overflow-x-auto">
           <button
             onClick={() => onSelectNavTab('home')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'home' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'home' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             HOME
           </button>
           <button
             onClick={() => onSelectNavTab('shop')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'shop' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'shop' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             SHOP
           </button>
           <button
             onClick={() => onSelectNavTab('best')}
-            className={`py-1.5 px-2 flex items-center space-x-1 cursor-pointer whitespace-nowrap ${activeNavTab === 'best' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 flex items-center space-x-1 cursor-pointer whitespace-nowrap ${activeNavTab === 'best' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             <span>BEST</span>
             <span className="text-[10px] text-[#707072]">50</span>
           </button>
           <button
             onClick={() => onSelectNavTab('sale')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'sale' ? 'text-[#d30005] font-bold border-b-2 border-[#d30005]' : 'text-[#d30005]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'sale' ? 'text-[#d30005] font-bold border-b-2 border-[#d30005]' : 'text-[#d30005]'}`}
           >
             SALE
           </button>
           <button
             onClick={() => onSelectNavTab('new')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'new' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'new' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             NEW
           </button>
           <button
             onClick={() => onSelectNavTab('snap')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'snap' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'snap' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             SNAP
           </button>
           <button
             onClick={() => onSelectNavTab('mypage')}
-            className={`py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'mypage' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
+            className={`shrink-0 py-1.5 px-2 cursor-pointer whitespace-nowrap ${activeNavTab === 'mypage' ? 'text-[#111111] font-bold border-b-2 border-[#111111]' : 'text-[#707072]'}`}
           >
             MY
           </button>

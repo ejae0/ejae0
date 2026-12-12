@@ -464,7 +464,7 @@ function AppContent() {
   const highlightProduct = productsData.find((p) => p.id === 'bag-1') || productsData[0] || PRODUCTS[0];
 
   return (
-    <div className="min-h-screen bg-[#f5f5f5] text-[#111111] font-sans antialiased selection:bg-black selection:text-white flex flex-col">
+    <div className="min-h-screen overflow-x-clip bg-[#f5f5f5] text-[#111111] font-sans antialiased selection:bg-black selection:text-white flex flex-col">
       {/* 1. Header with announcement, nav links, and Admin Authentication */}
       <Header
         activeNavTab={activeNavTab}

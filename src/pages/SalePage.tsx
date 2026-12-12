@@ -128,12 +128,12 @@ export const SalePage: React.FC<SalePageProps> = ({
             <Clock className="w-3.5 h-3.5" />
             <span>DAILY TIME SALE · RESETS AT 12:00 PM ({cycleInfo.countdown})</span>
           </div>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase leading-[0.92] tracking-tight sm:whitespace-nowrap">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase leading-[0.92] tracking-tight break-keep">
             DAILY TIME SALE
           </h1>
-          <p className="text-xs sm:text-sm text-[#cacacb] font-normal leading-relaxed pt-0.5 sm:whitespace-nowrap break-keep">
+          <p className="text-xs sm:text-sm text-[#cacacb] font-normal leading-relaxed pt-0.5 break-keep">
             매일 정오(12:00)를 기준으로 새롭게 선정되는 오늘의 타임세일 특가 라인업입니다.
-            <br />
+            <br className="hidden sm:inline" />{' '}
             평소보다 높은 타임세일 전용 할인율로 다음 정오까지 한정 특가에 만나보세요.
           </p>
         </div>
@@ -146,7 +146,7 @@ export const SalePage: React.FC<SalePageProps> = ({
           <span className="text-xs font-semibold uppercase tracking-wider text-[#707072] w-24 shrink-0">
             GENDER
           </span>
-          <div className="flex space-x-2 sm:space-x-3">
+          <div className="flex flex-wrap gap-2 sm:gap-3">
             <button
               onClick={() => {
                 setCurrentGender('all');
@@ -262,7 +262,7 @@ export const SalePage: React.FC<SalePageProps> = ({
           </button>
 
           {isSortDropdownOpen && (
-            <div className="absolute right-0 top-full mt-2 w-64 bg-white shadow-xl border border-[#cacacb] py-2 z-40">
+            <div className="absolute right-0 top-full mt-2 w-64 max-w-[calc(100vw-3rem)] bg-white shadow-xl border border-[#cacacb] py-2 z-40">
               <div className="px-4 py-2 border-b border-[#e5e5e5] text-[11px] font-mono font-medium tracking-wider text-[#707072] uppercase">
                 정렬 기준 (SORT BY)
               </div>
@@ -412,7 +412,7 @@ export const SalePage: React.FC<SalePageProps> = ({
                 </h3>
 
                 <div className="pt-0.5">
-                  <div className="flex items-baseline space-x-2">
+                  <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
                     <span className="text-sm font-medium text-[#d30005] tabular-nums">
                       ₩{formattedPrice}
                     </span>

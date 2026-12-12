@@ -71,16 +71,16 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     <div className="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 transition-opacity duration-300">
       <div className="fixed inset-0 -z-10" onClick={onClose} />
 
-      <div className="bg-white w-full max-w-2xl p-6 sm:p-8 rounded-none border border-[#cacacb] shadow-2xl relative">
+      <div className="bg-white w-full max-w-2xl p-5 sm:p-8 rounded-none border border-[#cacacb] shadow-2xl relative">
         <button
           onClick={onClose}
-          className="absolute top-6 right-6 w-9 h-9 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 sm:top-6 sm:right-6 w-9 h-9 rounded-full bg-[#f5f5f5] hover:bg-[#e5e5e5] flex items-center justify-center text-[#111111] transition-colors cursor-pointer"
           aria-label="Close search"
         >
           <X className="w-4 h-4" />
         </button>
 
-        <h3 className="text-xs font-semibold tracking-widest text-[#707072] uppercase mb-4">
+        <h3 className="text-xs font-semibold tracking-widest text-[#707072] uppercase mb-4 pr-12">
           SEARCH MONO:DAY
         </h3>
 

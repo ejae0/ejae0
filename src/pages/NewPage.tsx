@@ -64,12 +64,12 @@ export const NewPage: React.FC<NewPageProps> = ({
             <Sparkles className="w-3.5 h-3.5" />
             <span>26FW NEW SEASON ARRIVALS</span>
           </div>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase leading-[0.92] tracking-tight sm:whitespace-nowrap">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase leading-[0.92] tracking-tight break-keep">
             26FW NEW COLLECTION
           </h1>
-          <p className="text-xs sm:text-sm text-[#cacacb] font-normal leading-relaxed pt-0.5 sm:whitespace-nowrap break-keep">
+          <p className="text-xs sm:text-sm text-[#cacacb] font-normal leading-relaxed pt-0.5 break-keep">
             이번 시즌 새롭게 입고된 최신 26FW 라인업을 가장 먼저 만나보세요.
-            <br />
+            <br className="hidden sm:inline" />{' '}
             단독 입점 브랜드의 뉴 시즌 컬렉션을 최신 발매일 순서로 확인하실 수 있습니다.
           </p>
         </div>
@@ -82,7 +82,7 @@ export const NewPage: React.FC<NewPageProps> = ({
           <span className="text-xs font-semibold uppercase tracking-wider text-[#707072] w-24 shrink-0">
             GENDER
           </span>
-          <div className="flex space-x-2 sm:space-x-3">
+          <div className="flex flex-wrap gap-2 sm:gap-3">
             <button
               onClick={() => setCurrentGender('all')}
               className={`px-4 py-1.5 rounded-full text-xs font-medium tracking-normal transition-all cursor-pointer ${
@@ -263,7 +263,7 @@ export const NewPage: React.FC<NewPageProps> = ({
                 </h3>
 
                 {/* Price */}
-                <div className="flex items-baseline space-x-2 pt-0.5">
+                <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 pt-0.5">
                   <span className="text-sm font-medium text-[#111111] tabular-nums">
                     ₩{formattedPrice}
                   </span>

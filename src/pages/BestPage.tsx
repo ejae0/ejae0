@@ -46,9 +46,9 @@ export const BestPage: React.FC<BestPageProps> = ({
     <div className="max-w-[1440px] mx-auto px-6 sm:px-8 pt-4 sm:pt-5 pb-10 sm:pb-12">
       {/* Top 3 Podium Showcase Card (Nike neutral dark container) */}
       <div className="bg-[#111111] text-white p-5 sm:p-6 mb-8 border border-[#39393b] rounded-none">
-          <div className="flex items-center justify-between border-b border-[#39393b] pb-3 mb-5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#39393b] pb-3 mb-5">
             <span className="text-xs tracking-widest text-[#cacacb] font-medium uppercase flex items-center space-x-2">
-              <Crown className="w-4 h-4 text-white" />
+              <Crown className="w-4 h-4 text-white shrink-0" />
               <span>TOP 3 PODIUM HONORS</span>
             </span>
             <span className="text-[11px] text-[#9e9ea0]">집계 기준 : 최근 3일 누적 판매량</span>
@@ -237,7 +237,7 @@ export const BestPage: React.FC<BestPageProps> = ({
                 </div>
 
                 {/* Price */}
-                <div className="flex items-baseline space-x-2 pt-0.5">
+                <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 pt-0.5">
                   {item.discount > 0 ? (
                     <>
                       <span className="text-sm font-medium text-[#d30005] tabular-nums">
